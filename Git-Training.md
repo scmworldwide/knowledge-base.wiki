@@ -139,7 +139,7 @@ git push origin hotfix
 
 ## Following will be covered during the session 2.
 
-## Demonstration of tri-merge
+Demonstration of tri-merge
 Modify a file and checkin to hotfix branch
 ```
 git branch
@@ -149,7 +149,6 @@ git status
 git commit -a
 git push origin hotfix
 ```
-
 Modify a file and checkin to master branch
 ```
 git branch
@@ -159,7 +158,6 @@ vim file4.txt # Modify on master branch
 git commit -a
 git push origin master
 ```
-
 At this point both hotfix & master branch will have a single with different contents. Now lets merge the file that’s on hotfix to the master branch.
 ```
 git branch
