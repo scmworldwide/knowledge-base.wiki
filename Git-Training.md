@@ -10,12 +10,12 @@ About the [differences](https://git.wiki.kernel.org/index.php/GitSvnCrashCourse)
 * Create a repository from the Github UI with name as ‘git-training’.
 * Generate ssh keys using “ssh-keygen -t rsa” from a Macbook / Linux and add the contents of “~/.ssh/id_rsa.pub” to https://github.com/<org_name>/<repository_name>/settings/keys. Upon doing this, it will be possible to commit files from the Command Line. (Very Important step without which one will encounter “Insufficient Permissions”). 
 
-> echo "# git-training" >> README.md
-> git init #(First Step in initializing a git repository)
-> git add README.md 
-> git commit -m "first commit"
-> git remote add origin git@github.com:praneshvittal/git-training.git 
-> git push -u origin master # (At this point, if error message is “Please make sure you have the correct access rights”, please make sure that your public keys are added to the github as mentioned above. The keys would take some time to work, give it about 2 minutes and retry the push operation).
+`echo "# git-training" >> README.md`
+`git init #(First Step in initializing a git repository)`
+`git add README.md `
+`git commit -m "first commit"`
+`git remote add origin git@github.com:praneshvittal/git-training.git `
+`git push -u origin master # (At this point, if error message is “Please make sure you have the correct access rights”, please make sure that your public keys are added to the github as mentioned above. The keys would take some time to work, give it about 2 minutes and retry the push operation).`
 
 <Do some changes to README.md file>
 git add README.md
