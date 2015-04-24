@@ -1,5 +1,6 @@
 ## Recorded Session on YouTube
 [Part 1](https://www.youtube.com/watch?v=fBo7YdUt_aU)
+[Part 2](https://www.youtube.com/watch?v=DWRqynDg3GU)
 
 ## Slides
 Slide Deck on [slideshare.net](http://www.slideshare.net/PraneshVittal/git-in-a-nutshell-45843120)
